@@ -41,7 +41,7 @@ df.head()
 ---
 ## ⚙️ 2. Preparación de datos | Data Preparation
 
-🇪🇸 Separamos las variables de entrada (features) y la variable de salida (target).
+🇪🇸 Separamos las variables de entrada (features) y la variable de salida (target).  
 🇬🇧 We separate the input variables (features) from the output variable (target).
 ```python
 X = df.drop("Outcome", axis=1)
