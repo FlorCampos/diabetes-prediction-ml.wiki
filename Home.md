@@ -38,4 +38,5 @@ df.head()
 ![Image1](https://github.com/user-attachments/assets/1a886791-5eef-48cc-a98e-9f549ec0abd1)
 
 
+![Image1](https://github.com/user-attachments/assets/bcb9edef-68d7-4ccb-908c-6ccbf1e09ce5)
 
