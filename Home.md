@@ -35,4 +35,5 @@ df = pd.read_csv("diabetes.csv")
 df.head()
 texto prueba
 
-![Image](https://github.com/FlorCampos/diabetes-prediction-ml/issues/1#issue-3491782294)
+
+![Image1](https://raw.githubusercontent.com/FlorCampos/diabetes-prediction-ml/main/images/Image1.jpg)
