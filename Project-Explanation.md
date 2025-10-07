@@ -36,7 +36,7 @@ df.head()
 🧩 En este dataset cada fila representa un paciente y cada columna una medición médica.
 🧩 Each row represents a patient and each column a medical measurement.  
 
-📸 Imagen de la tabla o gráfico con df.head())
+📸 Imagen de la tabla o gráfico con df.head()
 ![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
 
 ---
@@ -81,3 +81,34 @@ X_test_scaled = scaler.transform(X_test)
 
 - Escalarlas ayuda a los modelos a aprender de manera más equilibrada.  
   Scaling helps models learn more evenly.  
+
+---
+
+
+## 🤖 4. Entrenamiento de modelos | Model Training
+
+```python
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
+from xgboost import XGBClassifier
+
+models = {
+    "Logistic Regression": LogisticRegression(max_iter=1000),
+    "Random Forest": RandomForestClassifier(n_estimators=100, random_state=42),
+    "XGBoost": XGBClassifier(use_label_encoder=False, eval_metric="logloss", random_state=42)
+}
+
+```
+- 🇪🇸 Entrenamos cada modelo con los datos escalados.  
+  🇬🇧 Each model is trained using the scaled data.  
+
+```python
+for name, model in models.items():
+    model.fit(X_train_scaled, y_train)
+
+```
+- 📊 Estos algoritmos aprenden patrones que distinguen entre pacientes con y sin diabetes.  
+     These algorithms learn patterns that differentiate diabetic from non-diabetic patients.
+---
+
+## 📈 5. Evaluación de desempeño | Model Evaluation
