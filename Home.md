@@ -1,7 +1,9 @@
-# 🩺 Predicción de Diabetes con Machine Learning
+# 🩺 Diabetes Prediction with Machine Learning | Predicción de Diabetes con Machine Learning
 
-## 🎯 Objetivo
+## 🎯 Objetive | Objectivo
 Predecir si una persona **tiene o no diabetes** usando información médica (edad, nivel de glucosa, presión arterial, IMC, etc.).
+
+To predict whether a person has diabetes or not using medical indicators such as age, glucose level, blood pressure, BMI, etc.  
 
 Este es un problema de **clasificación binaria**:
 - `0` → No tiene diabetes  
@@ -9,26 +11,25 @@ Este es un problema de **clasificación binaria**:
 
 ---
 
-## 🧩 Paso 1 — Importar librerías
+## 🧠 Descripción general del proyecto | Project Overview
+
+🇪🇸 Este proyecto aplica algoritmos de **Machine Learning supervisado** para analizar datos clínicos reales (Pima Indians Diabetes Dataset).  
+🇬🇧 This project applies **supervised Machine Learning algorithms** to analyze real clinical data (Pima Indians Diabetes Dataset).  
+
+📊 Se entrenaron tres modelos / Three models were trained:
+- Logistic Regression 🧩  
+- Random Forest 🌳  
+- XGBoost ⚡  
+
+El objetivo es comparar su desempeño y comprender qué variables médicas son más relevantes.  
+The goal is to compare their performance and understand which medical features are most important.
+
+---
+
+## 📚 1. Carga y exploración de datos | Data Loading and Exploration
 
 ```python
 import pandas as pd
-import numpy as np
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier
-from xgboost import XGBClassifier
-from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
 
-Qué hace cada una:
-
-Pandas / Numpy: manejo de datos y cálculos numéricos.
-
-train_test_split: divide el dataset en entrenamiento y prueba.
-
-StandardScaler: normaliza los valores de entrada.
-
-Modelos: Logistic Regression, Random Forest, XGBoost → algoritmos que aprenden a clasificar.
-
-Metrics: permiten medir la calidad de las predicciones.
+df = pd.read_csv("diabetes.csv")
+df.head()
