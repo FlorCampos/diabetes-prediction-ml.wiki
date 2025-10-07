@@ -20,6 +20,27 @@ import pandas as pd
 
 df = pd.read_csv("diabetes.csv")
 df.head() 
+```
+🧩 En este dataset cada fila representa un paciente y cada columna una medición médica.
+🧩 Each row represents a patient and each column a medical measurement.
+
+| Feature                  | Description                      |
+| ------------------------ | -------------------------------- |
+| Pregnancies              | Number of times pregnant         |
+| Glucose                  | Plasma glucose concentration     |
+| BloodPressure            | Diastolic blood pressure (mm Hg) |
+| SkinThickness            | Triceps skin fold thickness (mm) |
+| Insulin                  | 2-Hour serum insulin (mu U/ml)   |
+| BMI                      | Body Mass Index                  |
+| DiabetesPedigreeFunction | Family history of diabetes       |
+| Age                      | Age (years)                      |
+| Outcome                  | 1 = Diabetes, 0 = No Diabetes    |
+
+![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
+
 ---
 ## 📚 1. Carga y e
+![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
+
+
 ![Image1](https://github.com/user-attachments/assets/7bcaea00-2131-45cb-ba7d-e6c9208a4711)
