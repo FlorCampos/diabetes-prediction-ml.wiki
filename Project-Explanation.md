@@ -34,8 +34,9 @@ df.head()
 | Outcome                  | 1 = Diabetes, 0 = No Diabetes    |
 
 🧩 En este dataset cada fila representa un paciente y cada columna una medición médica.
-🧩 Each row represents a patient and each column a medical measurement.
+🧩 Each row represents a patient and each column a medical measurement.  
 
+📸 Imagen de la tabla o gráfico con df.head())
 ![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
 
 ---
@@ -60,3 +61,23 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 💡 El parámetro stratify=y garantiza que haya la misma proporción de pacientes con y sin diabetes en ambos conjuntos.  
 💡 The stratify=y parameter ensures the same proportion of diabetic and non-diabetic patients in both sets.
+
+---
+
+## ⚖️ 3. Escalado de variables | Feature Scaling
+
+```python
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+```
+📏 Por qué escalar / Why scaling matters:
+
+- 🇪🇸 Las variables médicas tienen diferentes unidades (por ejemplo, glucosa ~200, edad ~50).  
+  🇬🇧 Medical variables have different units (e.g., glucose ~200, age ~50).  
+
+- Escalarlas ayuda a los modelos a aprender de manera más equilibrada.  
+  Scaling helps models learn more evenly.  
