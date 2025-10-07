@@ -21,9 +21,6 @@ import pandas as pd
 df = pd.read_csv("diabetes.csv")
 df.head() 
 ```
-🧩 En este dataset cada fila representa un paciente y cada columna una medición médica.
-🧩 Each row represents a patient and each column a medical measurement.
-
 | Feature                  | Description                      |
 | ------------------------ | -------------------------------- |
 | Pregnancies              | Number of times pregnant         |
@@ -35,6 +32,9 @@ df.head()
 | DiabetesPedigreeFunction | Family history of diabetes       |
 | Age                      | Age (years)                      |
 | Outcome                  | 1 = Diabetes, 0 = No Diabetes    |
+
+🧩 En este dataset cada fila representa un paciente y cada columna una medición médica.
+🧩 Each row represents a patient and each column a medical measurement.
 
 ![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
 
