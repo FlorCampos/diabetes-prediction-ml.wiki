@@ -47,3 +47,16 @@ df.head()
 X = df.drop("Outcome", axis=1)
 y = df["Outcome"]
 ```
+Luego dividimos los datos en entrenamiento y prueba.  
+Then we split into training and testing sets:
+
+```python
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42, stratify=y
+)
+```
+
+💡 El parámetro stratify=y garantiza que haya la misma proporción de pacientes con y sin diabetes en ambos conjuntos.  
+💡 The stratify=y parameter ensures the same proportion of diabetic and non-diabetic patients in both sets.
