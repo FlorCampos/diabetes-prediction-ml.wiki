@@ -39,11 +39,11 @@ df.head()
 ![Image1](https://github.com/user-attachments/assets/f86d67d3-c8f9-49de-a7e0-48cc4c5b6654)
 
 ---
-## 📚 ⚙️ 2. Preparación de datos | Data Preparation
+## ⚙️ 2. Preparación de datos | Data Preparation
 
 🇪🇸 Separamos las variables de entrada (features) y la variable de salida (target).
 🇬🇧 We separate the input variables (features) from the output variable (target).
-
+```python
 X = df.drop("Outcome", axis=1)
 y = df["Outcome"]
-
+```
