@@ -35,5 +35,7 @@ df = pd.read_csv("diabetes.csv")
 df.head()
 
 <img width="913" height="801" alt="2025-10-07_10-08-57" src="https://github.com/user-attachments/assets/04964b4a-d537-4fac-a89c-6abf39b296bf" />
+![Image1](https://github.com/user-attachments/assets/1a886791-5eef-48cc-a98e-9f549ec0abd1)
+
 
 
