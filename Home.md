@@ -1,7 +1,7 @@
 Welcome to the diabetes-prediction-ml wiki!
 diabetes
 
-# 🧩 Paso 1 — Importar librerías
+# 🧩 Paso 1 — Import libraries
 
 ```python
 import pandas as pd
