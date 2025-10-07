@@ -36,4 +36,8 @@ df.head()
 texto prueba
 
 
-![Image1](https://raw.githubusercontent.com/FlorCampos/diabetes-prediction-ml/main/images/Image1.jpg)
+![Image1](https://florcampos.github.io/Image1.jpg)
+![Image1](https://github.com/user-attachments/assets/e74224d2-b9a5-4e9e-b1e5-d2c510940d8d)
+![alt](https://florcampos.github.io/diabetes-prediction-ml/Image1.jpg)
+
+![alt](https://florcampos.github.io/diabetes-prediction-ml/Image1.jpg)
