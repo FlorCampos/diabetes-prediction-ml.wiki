@@ -108,7 +108,19 @@ for name, model in models.items():
 
 ```
 - 📊 Estos algoritmos aprenden patrones que distinguen entre pacientes con y sin diabetes.  
-     These algorithms learn patterns that differentiate diabetic from non-diabetic patients.
+      These algorithms learn patterns that differentiate diabetic from non-diabetic patients.
 ---
 
-## 📈 5. Evaluación de desempeño | Model Evaluation
+## 📈 5. Evaluación de desempeño | Model Evaluation. 
+
+```python
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
+
+```
+| Métrica            | Descripción (ES)                                                      | Description (EN)                                       |
+| ------------------- | --------------------------------------------------------------------- | ------------------------------------------------------ |
+| Accuracy            | Porcentaje de predicciones correctas                                 | % of correct predictions                               |
+| Precision           | De los diagnosticados como diabetes, cuántos realmente lo son         | Of those predicted diabetic, how many truly are        |
+| Recall (Sensibilidad) | De todos los pacientes con diabetes, cuántos fueron detectados       | Of all diabetic patients, how many were detected       |
+| F1-Score            | Balance entre Precision y Recall                                     | Balance between Precision and Recall                   |
+| ROC-AUC             | Qué tan bien el modelo separa ambas clases                           | Model’s ability to separate both classes               |
