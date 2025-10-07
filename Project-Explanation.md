@@ -146,3 +146,57 @@ Las variables más importantes fueron Glucose, BMI, y Age.
 The XGBoost model achieved the best overall performance, showing the ideal balance between sensitivity and precision.
 Top features were Glucose, BMI, and Age.  
 
+---
+
+## 🔍 7. Interpretación de variables | Feature Importance
+
+```python
+importances = models["Random Forest"].feature_importances_
+pd.Series(importances, index=X.columns).sort_values(ascending=False)
+```
+
+📊 **Variables más relevantes / Most important features:**
+
+1. **Glucose** 🩸
+2. **BMI** ⚖️
+3. **Age** 👵
+4. **Blood Pressure** 💓
+
+Estas coinciden con la evidencia médica sobre factores de riesgo de diabetes.  
+These align with medical evidence about diabetes risk factors.  
+
+---
+
+## 🧩 8. Conclusiones finales | Final Conclusions
+
+🇪🇸 **Este proyecto demuestra cómo un flujo de Machine Learning puede aplicarse a problemas de salud reales:**
+
+1. Limpieza y análisis de datos
+2. Entrenamiento de modelos
+3. Evaluación de desempeño
+4. Interpretación clínica
+
+🇬🇧 **This project demonstrates how an ML pipeline can be applied to real healthcare challenges:**
+
+1. Data cleaning and analysis
+2. Model training
+3. Performance evaluation
+4. Clinical interpretation
+
+🧪 **In this case, XGBoost showed strong potential for early diabetes detection using common health indicators.**
+
+📚 **Referencias | References**
+
+- Pima Indians Diabetes Dataset – Kaggle
+- Scikit-learn Documentation
+- XGBoost Documentation 
+
+✨ **Autor | Author**
+
+**Flor Campos**  
+Senior QA Automation Engineer → Transitioning to AI Engineer  
+📍 Montreal, Canada  
+
+🔗 [LinkedIn](https://www.linkedin.com/in/florcampos)  
+💻 [GitHub](https://github.com/)
+
