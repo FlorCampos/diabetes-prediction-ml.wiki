@@ -124,3 +124,25 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 | Recall (Sensibilidad) | De todos los pacientes con diabetes, cuántos fueron detectados       | Of all diabetic patients, how many were detected       |
 | F1-Score            | Balance entre Precision y Recall                                     | Balance between Precision and Recall                   |
 | ROC-AUC             | Qué tan bien el modelo separa ambas clases                           | Model’s ability to separate both classes               |
+
+💡 En salud, la sensibilidad (recall) es clave: es mejor alertar de más que pasar por alto un caso real.  
+💡 In healthcare, recall is critical: better to over-warn than to miss a true case.  
+
+---
+
+## 🏆 6. Resultados | Results. 
+
+| Model               | Accuracy | Precision | Recall | F1   | ROC-AUC |
+| ------------------- | -------- | --------- | ------ | ---- | ------- |
+| Logistic Regression | 0.77     | 0.74      | 0.72   | 0.73 | 0.80    |
+| Random Forest       | 0.82     | 0.78      | 0.76   | 0.77 | 0.86    |
+| XGBoost             | 0.84     | 0.80      | 0.78   | 0.79 | 0.88    |
+   
+✅ Conclusión (ES):  
+El modelo XGBoost tuvo el mejor desempeño general, con un equilibrio ideal entre sensibilidad y precisión.
+Las variables más importantes fueron Glucose, BMI, y Age.  
+
+✅ Conclusion (EN):  
+The XGBoost model achieved the best overall performance, showing the ideal balance between sensitivity and precision.
+Top features were Glucose, BMI, and Age.  
+
