@@ -46,5 +46,8 @@ texto prueba
 ![Image1](https://florcampos.github.io/diabetes-prediction-ml/Image1.jpg)
 ![Image1](https://github.com/florcampos/diabetes-prediction-ml.wiki/raw/main/images/Image1.jpg)
 
+![Image1](https://github.com/user-attachments/assets/f26cee05-1070-42ba-939e-3034c21795b4)
+
+
 
 
