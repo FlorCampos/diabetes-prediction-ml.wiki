@@ -19,4 +19,7 @@ The goal is to compare their performance and understand which medical features a
 import pandas as pd
 
 df = pd.read_csv("diabetes.csv")
-df.head()
+df.head() 
+---
+## 📚 1. Carga y e
+![Image1](https://github.com/user-attachments/assets/7bcaea00-2131-45cb-ba7d-e6c9208a4711)
