@@ -33,10 +33,6 @@ import pandas as pd
 
 df = pd.read_csv("diabetes.csv")
 df.head()
+texto prueba
 
-<img width="913" height="801" alt="2025-10-07_10-08-57" src="https://github.com/user-attachments/assets/04964b4a-d537-4fac-a89c-6abf39b296bf" />
-![Image1](https://github.com/user-attachments/assets/1a886791-5eef-48cc-a98e-9f549ec0abd1)
-
-
-![Image1](https://github.com/user-attachments/assets/bcb9edef-68d7-4ccb-908c-6ccbf1e09ce5)
-![Image](https://github.com/user-attachments/assets/29f64ee0-9652-4d1b-93ac-de91df5284ba)
+![Image](https://github.com/FlorCampos/diabetes-prediction-ml/issues/1#issue-3491782294)
